@@ -1,0 +1,2 @@
+set_global_assignment -name VERILOG_FILE rtl/pll.v
+set_global_assignment -name QIP_FILE rtl/pll.qip
